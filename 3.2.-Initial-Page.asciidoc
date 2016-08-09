@@ -1,0 +1,11 @@
+== Configuration goes in the Web.Config file 
+
+=== AppSetting to indicate the initial page. 
+
+The module navigates to this page when trying a backward operation with an empty tracking (no page to go backward)
+
+
+  <!-- CUSTOM - APP SETTING FOR THE HTTP FLOW SYSTEM START PAGE -->
+  <appSettings>
+    <add key="FW.HttpFlow.HttpFlowSystem.StartPage" value="~/Default"/>
+  </appSettings>
