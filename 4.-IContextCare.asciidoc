@@ -11,7 +11,6 @@ This is the interface to implement in pages which are context dependent.
         /// Gets the context of the page
         /// </summary>
         HttpContextItemCollection GetContext();
-
         /// <summary>
         /// Sets the context to the page
         /// </summary>
